@@ -1,0 +1,2712 @@
+{
+  "auditoria": {
+    "registros": 270,
+    "conteos": {
+      "CP-SAT_intentos": 90,
+      "CP-SAT_validos": 69,
+      "NSGA-II_intentos": 90,
+      "NSGA-II_validos": 90,
+      "Tabu_intentos": 90,
+      "Tabu_validos": 85
+    },
+    "errores": [],
+    "protocolos_de_origen": [
+      "4ce6576e22abb584bf4a65e39d9db725c7b01b116a17c7bb055fa711b195397e",
+      "fa3719ec9ad0ef57f12321d4b20fe568cea321d840c18a852c4ef279529d9d7f"
+    ]
+  },
+  "fechas_utc": {
+    "inicio": "2026-12-06T16:02:58.418253+00:00",
+    "fin": "2026-12-07T00:07:08.777457+00:00"
+  },
+  "por_solucion": {
+    "CP-SAT": {
+      "intentos": 90,
+      "validos": 69,
+      "tasa_pct": 76.66666666666667,
+      "tiempo_todos": {
+        "n": 90,
+        "mediana": 191.67746691000048,
+        "q1": 189.4534087619993,
+        "q3": 194.38506755174967,
+        "minimo": 188.25017726700025,
+        "maximo": 255.44006782000042
+      },
+      "tiempo_validos": {
+        "n": 69,
+        "mediana": 190.26592823100145,
+        "q1": 188.99461304300075,
+        "q3": 192.70306895200065,
+        "minimo": 188.25017726700025,
+        "maximo": 255.44006782000042
+      },
+      "primera_factible": {
+        "n": 69,
+        "mediana": 4.444271244000447,
+        "q1": 2.582920524999281,
+        "q3": 6.3496910309995656,
+        "minimo": 2.2358395110004494,
+        "maximo": 70.24146970400034
+      },
+      "calidad": {
+        "desigualdad_noches_h": {
+          "n": 69,
+          "mediana": 854.8129032258065,
+          "q1": 776.4705882352941,
+          "q3": 905.2903225806451,
+          "minimo": 524.1118611378978,
+          "maximo": 1003.2538226299694
+        },
+        "desigualdad_fines_festivos_h": {
+          "n": 69,
+          "mediana": 327.02411076629267,
+          "q1": 297.07137741704463,
+          "q3": 354.66801927466395,
+          "minimo": 231.62262236875475,
+          "maximo": 427.0738016738524
+        },
+        "preferencias_incumplidas": {
+          "n": 69,
+          "mediana": 51.0,
+          "q1": 48.0,
+          "q3": 54.0,
+          "minimo": 41.0,
+          "maximo": 59.0
+        },
+        "desajuste_semanal_h": {
+          "n": 69,
+          "mediana": 892.0,
+          "q1": 860.875,
+          "q3": 914.875,
+          "minimo": 756.125,
+          "maximo": 983.0
+        },
+        "horas_nocturnas": {
+          "n": 69,
+          "mediana": 2176.0,
+          "q1": 2080.0,
+          "q3": 2336.0,
+          "minimo": 1992.0,
+          "maximo": 2584.0
+        },
+        "horas_fines_festivos": {
+          "n": 69,
+          "mediana": 1290.0,
+          "q1": 1212.0,
+          "q3": 1372.0,
+          "minimo": 1104.0,
+          "maximo": 1462.0
+        }
+      },
+      "paradas": {
+        "fases_finalizadas": 69,
+        "UNKNOWN": 21
+      },
+      "arranque": {
+        "con_valido_al_finalizar_arranque": 67,
+        "sin_dato_arranque": 0,
+        "validos_obtenidos_despues": 2,
+        "validos_iniciales_mejorados": null,
+        "alcance": "Constructor común"
+      },
+      "sin_mejora_desde_primer_valido": 69,
+      "infracciones_fallos": {
+        "cobertura_turno_completo": 23,
+        "cobertura_intervalo": 23
+      },
+      "intentos_fallidos_por_regla": {
+        "cobertura_turno_completo": 21,
+        "cobertura_intervalo": 21
+      }
+    },
+    "NSGA-II": {
+      "intentos": 90,
+      "validos": 90,
+      "tasa_pct": 100.0,
+      "tiempo_todos": {
+        "n": 90,
+        "mediana": 239.00610788300037,
+        "q1": 182.02551458650078,
+        "q3": 264.1283206837502,
+        "minimo": 110.13150003900228,
+        "maximo": 302.996948546
+      },
+      "tiempo_validos": {
+        "n": 90,
+        "mediana": 239.00610788300037,
+        "q1": 182.02551458650078,
+        "q3": 264.1283206837502,
+        "minimo": 110.13150003900228,
+        "maximo": 302.996948546
+      },
+      "primera_factible": {
+        "n": 90,
+        "mediana": 5.304829591999805,
+        "q1": 2.911511495251773,
+        "q3": 13.703837613250244,
+        "minimo": 2.279948824998428,
+        "maximo": 75.01091070799885
+      },
+      "calidad": {
+        "desigualdad_noches_h": {
+          "n": 90,
+          "mediana": 536.3148185829704,
+          "q1": 510.8583078491335,
+          "q3": 577.0231112447988,
+          "minimo": 365.93548387096774,
+          "maximo": 761.3935483870968
+        },
+        "desigualdad_fines_festivos_h": {
+          "n": 90,
+          "mediana": 288.04344712341845,
+          "q1": 266.3622861755184,
+          "q3": 310.94722594762476,
+          "minimo": 193.73257553096022,
+          "maximo": 375.24118691351765
+        },
+        "preferencias_incumplidas": {
+          "n": 90,
+          "mediana": 50.0,
+          "q1": 47.0,
+          "q3": 54.0,
+          "minimo": 40.0,
+          "maximo": 64.0
+        },
+        "desajuste_semanal_h": {
+          "n": 90,
+          "mediana": 884.0,
+          "q1": 854.1875,
+          "q3": 915.53125,
+          "minimo": 776.875,
+          "maximo": 1015.875
+        },
+        "horas_nocturnas": {
+          "n": 90,
+          "mediana": 2032.0,
+          "q1": 1922.0,
+          "q3": 2126.0,
+          "minimo": 1728.0,
+          "maximo": 2440.0
+        },
+        "horas_fines_festivos": {
+          "n": 90,
+          "mediana": 1297.0,
+          "q1": 1224.0,
+          "q3": 1376.0,
+          "minimo": 1124.0,
+          "maximo": 1536.0
+        }
+      },
+      "paradas": {
+        "sin_mejora": 43,
+        "generaciones": 47
+      },
+      "arranque": {
+        "con_valido_al_finalizar_arranque": 86,
+        "sin_dato_arranque": 0,
+        "validos_obtenidos_despues": 4,
+        "validos_iniciales_mejorados": 83,
+        "alcance": "Población inicial completa"
+      },
+      "sin_mejora_desde_primer_valido": 2,
+      "infracciones_fallos": {},
+      "intentos_fallidos_por_regla": {}
+    },
+    "Tabu": {
+      "intentos": 90,
+      "validos": 85,
+      "tasa_pct": 94.44444444444444,
+      "tiempo_todos": {
+        "n": 90,
+        "mediana": 57.501000602000204,
+        "q1": 50.720469119750305,
+        "q3": 62.04986772424945,
+        "minimo": 19.925861005000115,
+        "maximo": 73.69180867400064
+      },
+      "tiempo_validos": {
+        "n": 85,
+        "mediana": 57.711060169999655,
+        "q1": 53.602408001000185,
+        "q3": 63.50118283000029,
+        "minimo": 19.925861005000115,
+        "maximo": 73.69180867400064
+      },
+      "primera_factible": {
+        "n": 85,
+        "mediana": 4.041009951999513,
+        "q1": 2.11592092400042,
+        "q3": 7.132914118000372,
+        "minimo": 1.824185123999996,
+        "maximo": 51.08367764899958
+      },
+      "calidad": {
+        "desigualdad_noches_h": {
+          "n": 85,
+          "mediana": 541.8,
+          "q1": 478.44165863066536,
+          "q3": 600.1112903225807,
+          "minimo": 321.28548387096777,
+          "maximo": 787.9225806451612
+        },
+        "desigualdad_fines_festivos_h": {
+          "n": 85,
+          "mediana": 305.80645161290323,
+          "q1": 278.98591549295776,
+          "q3": 328.4849099670302,
+          "minimo": 211.94077176189052,
+          "maximo": 392.17808546192407
+        },
+        "preferencias_incumplidas": {
+          "n": 85,
+          "mediana": 52.0,
+          "q1": 48.0,
+          "q3": 55.0,
+          "minimo": 39.0,
+          "maximo": 63.0
+        },
+        "desajuste_semanal_h": {
+          "n": 85,
+          "mediana": 929.0,
+          "q1": 896.5,
+          "q3": 969.75,
+          "minimo": 836.0,
+          "maximo": 1025.625
+        },
+        "horas_nocturnas": {
+          "n": 85,
+          "mediana": 2168.0,
+          "q1": 2072.0,
+          "q3": 2304.0,
+          "minimo": 1881.75,
+          "maximo": 2581.5
+        },
+        "horas_fines_festivos": {
+          "n": 85,
+          "mediana": 1280.0,
+          "q1": 1203.0,
+          "q3": 1362.0,
+          "minimo": 1108.25,
+          "maximo": 1515.375
+        }
+      },
+      "paradas": {
+        "iteraciones": 56,
+        "sin_mejora": 34
+      },
+      "arranque": {
+        "con_valido_al_finalizar_arranque": 67,
+        "sin_dato_arranque": 0,
+        "validos_obtenidos_despues": 18,
+        "validos_iniciales_mejorados": 67,
+        "alcance": "Constructor común"
+      },
+      "sin_mejora_desde_primer_valido": 0,
+      "infracciones_fallos": {
+        "cobertura_turno_completo": 5,
+        "cobertura_intervalo": 5
+      },
+      "intentos_fallidos_por_regla": {
+        "cobertura_turno_completo": 5,
+        "cobertura_intervalo": 5
+      }
+    }
+  },
+  "por_escenario": [
+    {
+      "escenario": "02_0",
+      "solucion": "CP-SAT",
+      "intentos": 10,
+      "validos": 10,
+      "tasa_pct": 100.0,
+      "tiempo_mediano_s": 193.00792634299978
+    },
+    {
+      "escenario": "02_1",
+      "solucion": "CP-SAT",
+      "intentos": 10,
+      "validos": 10,
+      "tasa_pct": 100.0,
+      "tiempo_mediano_s": 190.13631216900103
+    },
+    {
+      "escenario": "02_2",
+      "solucion": "CP-SAT",
+      "intentos": 10,
+      "validos": 9,
+      "tasa_pct": 90.0,
+      "tiempo_mediano_s": 191.63131079300092
+    },
+    {
+      "escenario": "05_0",
+      "solucion": "CP-SAT",
+      "intentos": 10,
+      "validos": 8,
+      "tasa_pct": 80.0,
+      "tiempo_mediano_s": 192.5981455525
+    },
+    {
+      "escenario": "05_1",
+      "solucion": "CP-SAT",
+      "intentos": 10,
+      "validos": 10,
+      "tasa_pct": 100.0,
+      "tiempo_mediano_s": 190.55121238650054
+    },
+    {
+      "escenario": "05_2",
+      "solucion": "CP-SAT",
+      "intentos": 10,
+      "validos": 2,
+      "tasa_pct": 20.0,
+      "tiempo_mediano_s": 194.27259703649997
+    },
+    {
+      "escenario": "11_0",
+      "solucion": "CP-SAT",
+      "intentos": 10,
+      "validos": 8,
+      "tasa_pct": 80.0,
+      "tiempo_mediano_s": 191.97910496750092
+    },
+    {
+      "escenario": "11_1",
+      "solucion": "CP-SAT",
+      "intentos": 10,
+      "validos": 10,
+      "tasa_pct": 100.0,
+      "tiempo_mediano_s": 190.4106629175003
+    },
+    {
+      "escenario": "11_2",
+      "solucion": "CP-SAT",
+      "intentos": 10,
+      "validos": 2,
+      "tasa_pct": 20.0,
+      "tiempo_mediano_s": 194.20066858999962
+    },
+    {
+      "escenario": "02_0",
+      "solucion": "NSGA-II",
+      "intentos": 10,
+      "validos": 10,
+      "tasa_pct": 100.0,
+      "tiempo_mediano_s": 186.755280008
+    },
+    {
+      "escenario": "02_1",
+      "solucion": "NSGA-II",
+      "intentos": 10,
+      "validos": 10,
+      "tasa_pct": 100.0,
+      "tiempo_mediano_s": 246.61622838150015
+    },
+    {
+      "escenario": "02_2",
+      "solucion": "NSGA-II",
+      "intentos": 10,
+      "validos": 10,
+      "tasa_pct": 100.0,
+      "tiempo_mediano_s": 222.7149412574995
+    },
+    {
+      "escenario": "05_0",
+      "solucion": "NSGA-II",
+      "intentos": 10,
+      "validos": 10,
+      "tasa_pct": 100.0,
+      "tiempo_mediano_s": 274.42530053149994
+    },
+    {
+      "escenario": "05_1",
+      "solucion": "NSGA-II",
+      "intentos": 10,
+      "validos": 10,
+      "tasa_pct": 100.0,
+      "tiempo_mediano_s": 233.75510069749998
+    },
+    {
+      "escenario": "05_2",
+      "solucion": "NSGA-II",
+      "intentos": 10,
+      "validos": 10,
+      "tasa_pct": 100.0,
+      "tiempo_mediano_s": 194.53827471550085
+    },
+    {
+      "escenario": "11_0",
+      "solucion": "NSGA-II",
+      "intentos": 10,
+      "validos": 10,
+      "tasa_pct": 100.0,
+      "tiempo_mediano_s": 257.9246716429998
+    },
+    {
+      "escenario": "11_1",
+      "solucion": "NSGA-II",
+      "intentos": 10,
+      "validos": 10,
+      "tasa_pct": 100.0,
+      "tiempo_mediano_s": 223.69582853550128
+    },
+    {
+      "escenario": "11_2",
+      "solucion": "NSGA-II",
+      "intentos": 10,
+      "validos": 10,
+      "tasa_pct": 100.0,
+      "tiempo_mediano_s": 264.5527601955
+    },
+    {
+      "escenario": "02_0",
+      "solucion": "Tabu",
+      "intentos": 10,
+      "validos": 10,
+      "tasa_pct": 100.0,
+      "tiempo_mediano_s": 56.450523987
+    },
+    {
+      "escenario": "02_1",
+      "solucion": "Tabu",
+      "intentos": 10,
+      "validos": 10,
+      "tasa_pct": 100.0,
+      "tiempo_mediano_s": 57.097431554000195
+    },
+    {
+      "escenario": "02_2",
+      "solucion": "Tabu",
+      "intentos": 10,
+      "validos": 10,
+      "tasa_pct": 100.0,
+      "tiempo_mediano_s": 56.24551746999987
+    },
+    {
+      "escenario": "05_0",
+      "solucion": "Tabu",
+      "intentos": 10,
+      "validos": 10,
+      "tasa_pct": 100.0,
+      "tiempo_mediano_s": 59.02965312849983
+    },
+    {
+      "escenario": "05_1",
+      "solucion": "Tabu",
+      "intentos": 10,
+      "validos": 10,
+      "tasa_pct": 100.0,
+      "tiempo_mediano_s": 57.25437400650026
+    },
+    {
+      "escenario": "05_2",
+      "solucion": "Tabu",
+      "intentos": 10,
+      "validos": 7,
+      "tasa_pct": 70.0,
+      "tiempo_mediano_s": 57.19714121400011
+    },
+    {
+      "escenario": "11_0",
+      "solucion": "Tabu",
+      "intentos": 10,
+      "validos": 10,
+      "tasa_pct": 100.0,
+      "tiempo_mediano_s": 58.71120662899966
+    },
+    {
+      "escenario": "11_1",
+      "solucion": "Tabu",
+      "intentos": 10,
+      "validos": 10,
+      "tasa_pct": 100.0,
+      "tiempo_mediano_s": 58.581566235500304
+    },
+    {
+      "escenario": "11_2",
+      "solucion": "Tabu",
+      "intentos": 10,
+      "validos": 8,
+      "tasa_pct": 80.0,
+      "tiempo_mediano_s": 55.817491759000404
+    }
+  ],
+  "comparaciones_pareadas": [
+    {
+      "primera": "CP-SAT",
+      "segunda": "Tabu",
+      "n": 69,
+      "preferencia": {
+        "Tabu": 69
+      },
+      "diferencias": {
+        "desigualdad_noches_h": {
+          "n": 69,
+          "mediana": 284.35872709739635,
+          "q1": 221.2970106075217,
+          "q3": 328.8103975535168,
+          "minimo": 2.2835101253616585,
+          "maximo": 479.46865959498547
+        },
+        "desigualdad_fines_festivos_h": {
+          "n": 69,
+          "mediana": 15.656860258686322,
+          "q1": -4.52258064516127,
+          "q3": 43.187156839341185,
+          "minimo": -73.44516129032257,
+          "maximo": 119.90016920473772
+        },
+        "preferencias_incumplidas": {
+          "n": 69,
+          "mediana": -1.0,
+          "q1": -3.0,
+          "q3": 1.0,
+          "minimo": -7.0,
+          "maximo": 9.0
+        },
+        "desajuste_semanal_h": {
+          "n": 69,
+          "mediana": -47.5,
+          "q1": -99.875,
+          "q3": -2.125,
+          "minimo": -160.25,
+          "maximo": 78.625
+        },
+        "horas_nocturnas": {
+          "n": 69,
+          "mediana": -20.25,
+          "q1": -53.125,
+          "q3": 16.0,
+          "minimo": -168.0,
+          "maximo": 176.0
+        },
+        "horas_fines_festivos": {
+          "n": 69,
+          "mediana": -2.0,
+          "q1": -28.125,
+          "q3": 18.0,
+          "minimo": -70.0,
+          "maximo": 106.0
+        }
+      },
+      "diferencia_tiempo_s": {
+        "n": 69,
+        "mediana": 133.34516964900104,
+        "q1": 132.06771037100043,
+        "q3": 144.26484285399874,
+        "minimo": 115.60987582100097,
+        "maximo": 191.14301842299983
+      },
+      "sentido_diferencias": {
+        "desigualdad_noches_h": {
+          "primera_mayor": 69
+        },
+        "desigualdad_fines_festivos_h": {
+          "primera_menor": 21,
+          "primera_mayor": 47,
+          "igual": 1
+        },
+        "preferencias_incumplidas": {
+          "primera_mayor": 24,
+          "primera_menor": 39,
+          "igual": 6
+        },
+        "desajuste_semanal_h": {
+          "primera_menor": 53,
+          "primera_mayor": 16
+        },
+        "horas_nocturnas": {
+          "primera_mayor": 25,
+          "primera_menor": 43,
+          "igual": 1
+        },
+        "horas_fines_festivos": {
+          "primera_mayor": 31,
+          "primera_menor": 36,
+          "igual": 2
+        }
+      }
+    },
+    {
+      "primera": "CP-SAT",
+      "segunda": "NSGA-II",
+      "n": 69,
+      "preferencia": {
+        "NSGA-II": 67,
+        "empate": 2
+      },
+      "diferencias": {
+        "desigualdad_noches_h": {
+          "n": 69,
+          "mediana": 307.3095467695275,
+          "q1": 237.50048216007713,
+          "q3": 364.3895853423337,
+          "minimo": 0.0,
+          "maximo": 539.3548387096773
+        },
+        "desigualdad_fines_festivos_h": {
+          "n": 69,
+          "mediana": 33.72137619853359,
+          "q1": 3.978567399887197,
+          "q3": 65.60182602079635,
+          "minimo": -66.06451612903226,
+          "maximo": 161.91935074816132
+        },
+        "preferencias_incumplidas": {
+          "n": 69,
+          "mediana": 1.0,
+          "q1": -2.0,
+          "q3": 3.0,
+          "minimo": -11.0,
+          "maximo": 12.0
+        },
+        "desajuste_semanal_h": {
+          "n": 69,
+          "mediana": 4.75,
+          "q1": -31.25,
+          "q3": 39.75,
+          "minimo": -150.0,
+          "maximo": 152.75
+        },
+        "horas_nocturnas": {
+          "n": 69,
+          "mediana": 152.0,
+          "q1": 56.0,
+          "q3": 208.0,
+          "minimo": -72.0,
+          "maximo": 472.0
+        },
+        "horas_fines_festivos": {
+          "n": 69,
+          "mediana": -22.0,
+          "q1": -46.0,
+          "q3": 10.0,
+          "minimo": -142.0,
+          "maximo": 110.0
+        }
+      },
+      "diferencia_tiempo_s": {
+        "n": 69,
+        "mediana": -49.15840674299989,
+        "q1": -66.5072740430005,
+        "q3": 18.442539168000394,
+        "minimo": -106.53897123500053,
+        "maximo": 78.7601832149976
+      },
+      "sentido_diferencias": {
+        "desigualdad_noches_h": {
+          "primera_mayor": 67,
+          "igual": 2
+        },
+        "desigualdad_fines_festivos_h": {
+          "primera_mayor": 55,
+          "primera_menor": 12,
+          "igual": 2
+        },
+        "preferencias_incumplidas": {
+          "igual": 7,
+          "primera_mayor": 36,
+          "primera_menor": 26
+        },
+        "desajuste_semanal_h": {
+          "igual": 3,
+          "primera_mayor": 38,
+          "primera_menor": 28
+        },
+        "horas_nocturnas": {
+          "primera_mayor": 59,
+          "primera_menor": 6,
+          "igual": 4
+        },
+        "horas_fines_festivos": {
+          "primera_mayor": 22,
+          "primera_menor": 44,
+          "igual": 3
+        }
+      }
+    },
+    {
+      "primera": "Tabu",
+      "segunda": "NSGA-II",
+      "n": 69,
+      "preferencia": {
+        "Tabu": 35,
+        "NSGA-II": 34
+      },
+      "diferencias": {
+        "desigualdad_noches_h": {
+          "n": 69,
+          "mediana": -0.8354838709677779,
+          "q1": -45.31612903225806,
+          "q3": 77.43934760448519,
+          "minimo": -226.21290322580649,
+          "maximo": 264.1548387096774
+        },
+        "desigualdad_fines_festivos_h": {
+          "n": 69,
+          "mediana": 14.454808234630576,
+          "q1": -10.979759299781222,
+          "q3": 37.042730962043436,
+          "minimo": -104.56403753487194,
+          "maximo": 120.05649251838702
+        },
+        "preferencias_incumplidas": {
+          "n": 69,
+          "mediana": 2.0,
+          "q1": -1.0,
+          "q3": 4.0,
+          "minimo": -11.0,
+          "maximo": 11.0
+        },
+        "desajuste_semanal_h": {
+          "n": 69,
+          "mediana": 47.75,
+          "q1": 12.25,
+          "q3": 84.375,
+          "minimo": -95.0,
+          "maximo": 198.75
+        },
+        "horas_nocturnas": {
+          "n": 69,
+          "mediana": 160.0,
+          "q1": 69.25,
+          "q3": 250.625,
+          "minimo": -56.875,
+          "maximo": 417.0
+        },
+        "horas_fines_festivos": {
+          "n": 69,
+          "mediana": -15.0,
+          "q1": -45.75,
+          "q3": 14.0,
+          "minimo": -164.0,
+          "maximo": 127.375
+        }
+      },
+      "diferencia_tiempo_s": {
+        "n": 69,
+        "mediana": -185.81595140100035,
+        "q1": -206.45942495300005,
+        "q3": -128.7915911780001,
+        "minimo": -254.14948234200017,
+        "maximo": -53.729150529002254
+      },
+      "sentido_diferencias": {
+        "desigualdad_noches_h": {
+          "primera_menor": 35,
+          "primera_mayor": 34
+        },
+        "desigualdad_fines_festivos_h": {
+          "primera_mayor": 45,
+          "primera_menor": 24
+        },
+        "preferencias_incumplidas": {
+          "primera_menor": 21,
+          "primera_mayor": 42,
+          "igual": 6
+        },
+        "desajuste_semanal_h": {
+          "primera_mayor": 55,
+          "primera_menor": 14
+        },
+        "horas_nocturnas": {
+          "primera_menor": 8,
+          "primera_mayor": 61
+        },
+        "horas_fines_festivos": {
+          "primera_mayor": 28,
+          "primera_menor": 41
+        }
+      }
+    }
+  ],
+  "archivos_nsga": [
+    {
+      "escenario": "02_0",
+      "semilla": 211,
+      "alternativas": 19,
+      "rangos": {
+        "desigualdad_noches_h": 364.38709677419354,
+        "desigualdad_fines_festivos_h": 221.67741935483872,
+        "preferencias_incumplidas": 12,
+        "desajuste_semanal_h": 238.0,
+        "horas_nocturnas": 384.0,
+        "horas_fines_festivos": 228.0
+      }
+    },
+    {
+      "escenario": "02_0",
+      "semilla": 212,
+      "alternativas": 16,
+      "rangos": {
+        "desigualdad_noches_h": 297.29032258064524,
+        "desigualdad_fines_festivos_h": 191.94838709677418,
+        "preferencias_incumplidas": 11,
+        "desajuste_semanal_h": 132.0,
+        "horas_nocturnas": 248.0,
+        "horas_fines_festivos": 160.0
+      }
+    },
+    {
+      "escenario": "02_0",
+      "semilla": 213,
+      "alternativas": 54,
+      "rangos": {
+        "desigualdad_noches_h": 412.38709677419365,
+        "desigualdad_fines_festivos_h": 168.85161290322583,
+        "preferencias_incumplidas": 18,
+        "desajuste_semanal_h": 220.0,
+        "horas_nocturnas": 424.0,
+        "horas_fines_festivos": 200.0
+      }
+    },
+    {
+      "escenario": "02_0",
+      "semilla": 214,
+      "alternativas": 22,
+      "rangos": {
+        "desigualdad_noches_h": 458.2193548387096,
+        "desigualdad_fines_festivos_h": 144.82580645161292,
+        "preferencias_incumplidas": 13,
+        "desajuste_semanal_h": 228.0,
+        "horas_nocturnas": 368.0,
+        "horas_fines_festivos": 180.0
+      }
+    },
+    {
+      "escenario": "02_0",
+      "semilla": 215,
+      "alternativas": 28,
+      "rangos": {
+        "desigualdad_noches_h": 302.658064516129,
+        "desigualdad_fines_festivos_h": 107.61290322580646,
+        "preferencias_incumplidas": 11,
+        "desajuste_semanal_h": 159.0,
+        "horas_nocturnas": 376.0,
+        "horas_fines_festivos": 152.0
+      }
+    },
+    {
+      "escenario": "02_0",
+      "semilla": 216,
+      "alternativas": 26,
+      "rangos": {
+        "desigualdad_noches_h": 460.5935483870969,
+        "desigualdad_fines_festivos_h": 112.7741935483871,
+        "preferencias_incumplidas": 14,
+        "desajuste_semanal_h": 217.75,
+        "horas_nocturnas": 240.0,
+        "horas_fines_festivos": 182.0
+      }
+    },
+    {
+      "escenario": "02_0",
+      "semilla": 217,
+      "alternativas": 28,
+      "rangos": {
+        "desigualdad_noches_h": 237.41935483870975,
+        "desigualdad_fines_festivos_h": 164.9548387096774,
+        "preferencias_incumplidas": 17,
+        "desajuste_semanal_h": 203.25,
+        "horas_nocturnas": 416.0,
+        "horas_fines_festivos": 174.0
+      }
+    },
+    {
+      "escenario": "02_0",
+      "semilla": 218,
+      "alternativas": 44,
+      "rangos": {
+        "desigualdad_noches_h": 499.5096774193547,
+        "desigualdad_fines_festivos_h": 183.89677419354842,
+        "preferencias_incumplidas": 17,
+        "desajuste_semanal_h": 194.0,
+        "horas_nocturnas": 568.0,
+        "horas_fines_festivos": 200.0
+      }
+    },
+    {
+      "escenario": "02_0",
+      "semilla": 219,
+      "alternativas": 40,
+      "rangos": {
+        "desigualdad_noches_h": 431.48387096774195,
+        "desigualdad_fines_festivos_h": 115.94838709677421,
+        "preferencias_incumplidas": 16,
+        "desajuste_semanal_h": 237.0,
+        "horas_nocturnas": 424.0,
+        "horas_fines_festivos": 160.0
+      }
+    },
+    {
+      "escenario": "02_0",
+      "semilla": 220,
+      "alternativas": 30,
+      "rangos": {
+        "desigualdad_noches_h": 306.683870967742,
+        "desigualdad_fines_festivos_h": 120.87741935483874,
+        "preferencias_incumplidas": 10,
+        "desajuste_semanal_h": 161.0,
+        "horas_nocturnas": 512.0,
+        "horas_fines_festivos": 136.0
+      }
+    },
+    {
+      "escenario": "02_1",
+      "semilla": 211,
+      "alternativas": 34,
+      "rangos": {
+        "desigualdad_noches_h": 280.48601735776276,
+        "desigualdad_fines_festivos_h": 173.278059785674,
+        "preferencias_incumplidas": 16,
+        "desajuste_semanal_h": 237.0,
+        "horas_nocturnas": 384.0,
+        "horas_fines_festivos": 152.0
+      }
+    },
+    {
+      "escenario": "02_1",
+      "semilla": 212,
+      "alternativas": 36,
+      "rangos": {
+        "desigualdad_noches_h": 338.19093539054967,
+        "desigualdad_fines_festivos_h": 152.48956570783983,
+        "preferencias_incumplidas": 15,
+        "desajuste_semanal_h": 165.75,
+        "horas_nocturnas": 368.0,
+        "horas_fines_festivos": 118.0
+      }
+    },
+    {
+      "escenario": "02_1",
+      "semilla": 213,
+      "alternativas": 41,
+      "rangos": {
+        "desigualdad_noches_h": 358.21793635486983,
+        "desigualdad_fines_festivos_h": 135.05470953186688,
+        "preferencias_incumplidas": 15,
+        "desajuste_semanal_h": 187.0,
+        "horas_nocturnas": 384.0,
+        "horas_fines_festivos": 184.0
+      }
+    },
+    {
+      "escenario": "02_1",
+      "semilla": 214,
+      "alternativas": 62,
+      "rangos": {
+        "desigualdad_noches_h": 470.526518804243,
+        "desigualdad_fines_festivos_h": 135.74732092498587,
+        "preferencias_incumplidas": 17,
+        "desajuste_semanal_h": 239.625,
+        "horas_nocturnas": 344.0,
+        "horas_fines_festivos": 168.0
+      }
+    },
+    {
+      "escenario": "02_1",
+      "semilla": 215,
+      "alternativas": 40,
+      "rangos": {
+        "desigualdad_noches_h": 397.83220829315337,
+        "desigualdad_fines_festivos_h": 123.09165256627188,
+        "preferencias_incumplidas": 14,
+        "desajuste_semanal_h": 232.375,
+        "horas_nocturnas": 448.0,
+        "horas_fines_festivos": 187.5
+      }
+    },
+    {
+      "escenario": "02_1",
+      "semilla": 216,
+      "alternativas": 50,
+      "rangos": {
+        "desigualdad_noches_h": 472.34715525554486,
+        "desigualdad_fines_festivos_h": 181.3987591652566,
+        "preferencias_incumplidas": 13,
+        "desajuste_semanal_h": 273.0,
+        "horas_nocturnas": 344.0,
+        "horas_fines_festivos": 150.0
+      }
+    },
+    {
+      "escenario": "02_1",
+      "semilla": 217,
+      "alternativas": 35,
+      "rangos": {
+        "desigualdad_noches_h": 413.37704918032784,
+        "desigualdad_fines_festivos_h": 147.7552171460801,
+        "preferencias_incumplidas": 12,
+        "desajuste_semanal_h": 186.0,
+        "horas_nocturnas": 376.0,
+        "horas_fines_festivos": 118.0
+      }
+    },
+    {
+      "escenario": "02_1",
+      "semilla": 218,
+      "alternativas": 34,
+      "rangos": {
+        "desigualdad_noches_h": 234.6923818707811,
+        "desigualdad_fines_festivos_h": 119.54653130287647,
+        "preferencias_incumplidas": 15,
+        "desajuste_semanal_h": 159.0,
+        "horas_nocturnas": 416.0,
+        "horas_fines_festivos": 140.0
+      }
+    },
+    {
+      "escenario": "02_1",
+      "semilla": 219,
+      "alternativas": 44,
+      "rangos": {
+        "desigualdad_noches_h": 597.3353423336548,
+        "desigualdad_fines_festivos_h": 173.0400451212634,
+        "preferencias_incumplidas": 21,
+        "desajuste_semanal_h": 218.5,
+        "horas_nocturnas": 336.0,
+        "horas_fines_festivos": 124.0
+      }
+    },
+    {
+      "escenario": "02_1",
+      "semilla": 220,
+      "alternativas": 29,
+      "rangos": {
+        "desigualdad_noches_h": 215.01253616200574,
+        "desigualdad_fines_festivos_h": 153.0084602368866,
+        "preferencias_incumplidas": 11,
+        "desajuste_semanal_h": 222.75,
+        "horas_nocturnas": 280.0,
+        "horas_fines_festivos": 168.0
+      }
+    },
+    {
+      "escenario": "02_2",
+      "semilla": 211,
+      "alternativas": 29,
+      "rangos": {
+        "desigualdad_noches_h": 295.34862385321094,
+        "desigualdad_fines_festivos_h": 105.00029913251572,
+        "preferencias_incumplidas": 16,
+        "desajuste_semanal_h": 167.125,
+        "horas_nocturnas": 352.0,
+        "horas_fines_festivos": 128.0
+      }
+    },
+    {
+      "escenario": "02_2",
+      "semilla": 212,
+      "alternativas": 18,
+      "rangos": {
+        "desigualdad_noches_h": 201.1498470948012,
+        "desigualdad_fines_festivos_h": 116.48100508525278,
+        "preferencias_incumplidas": 14,
+        "desajuste_semanal_h": 143.0,
+        "horas_nocturnas": 152.0,
+        "horas_fines_festivos": 112.0
+      }
+    },
+    {
+      "escenario": "02_2",
+      "semilla": 213,
+      "alternativas": 29,
+      "rangos": {
+        "desigualdad_noches_h": 307.7675840978594,
+        "desigualdad_fines_festivos_h": 133.33891714029315,
+        "preferencias_incumplidas": 14,
+        "desajuste_semanal_h": 210.25,
+        "horas_nocturnas": 232.0,
+        "horas_fines_festivos": 156.0
+      }
+    },
+    {
+      "escenario": "02_2",
+      "semilla": 214,
+      "alternativas": 31,
+      "rangos": {
+        "desigualdad_noches_h": 311.420998980632,
+        "desigualdad_fines_festivos_h": 98.37152258450496,
+        "preferencias_incumplidas": 16,
+        "desajuste_semanal_h": 201.75,
+        "horas_nocturnas": 336.0,
+        "horas_fines_festivos": 94.0
+      }
+    },
+    {
+      "escenario": "02_2",
+      "semilla": 215,
+      "alternativas": 16,
+      "rangos": {
+        "desigualdad_noches_h": 231.35575942915398,
+        "desigualdad_fines_festivos_h": 74.35477116362551,
+        "preferencias_incumplidas": 11,
+        "desajuste_semanal_h": 159.0,
+        "horas_nocturnas": 184.0,
+        "horas_fines_festivos": 102.0
+      }
+    },
+    {
+      "escenario": "02_2",
+      "semilla": 216,
+      "alternativas": 28,
+      "rangos": {
+        "desigualdad_noches_h": 244.55045871559628,
+        "desigualdad_fines_festivos_h": 147.2473825904876,
+        "preferencias_incumplidas": 9,
+        "desajuste_semanal_h": 198.0,
+        "horas_nocturnas": 280.0,
+        "horas_fines_festivos": 116.0
+      }
+    },
+    {
+      "escenario": "02_2",
+      "semilla": 217,
+      "alternativas": 36,
+      "rangos": {
+        "desigualdad_noches_h": 296.02446483180427,
+        "desigualdad_fines_festivos_h": 157.76488184265628,
+        "preferencias_incumplidas": 12,
+        "desajuste_semanal_h": 194.5,
+        "horas_nocturnas": 256.0,
+        "horas_fines_festivos": 150.0
+      }
+    },
+    {
+      "escenario": "02_2",
+      "semilla": 218,
+      "alternativas": 17,
+      "rangos": {
+        "desigualdad_noches_h": 323.6534148827727,
+        "desigualdad_fines_festivos_h": 114.28656895004488,
+        "preferencias_incumplidas": 8,
+        "desajuste_semanal_h": 219.25,
+        "horas_nocturnas": 224.0,
+        "horas_fines_festivos": 114.0
+      }
+    },
+    {
+      "escenario": "02_2",
+      "semilla": 219,
+      "alternativas": 25,
+      "rangos": {
+        "desigualdad_noches_h": 456.39959225280325,
+        "desigualdad_fines_festivos_h": 125.98025725396349,
+        "preferencias_incumplidas": 18,
+        "desajuste_semanal_h": 127.0,
+        "horas_nocturnas": 336.0,
+        "horas_fines_festivos": 92.0
+      }
+    },
+    {
+      "escenario": "02_2",
+      "semilla": 220,
+      "alternativas": 32,
+      "rangos": {
+        "desigualdad_noches_h": 351.0377166156983,
+        "desigualdad_fines_festivos_h": 91.91863595572838,
+        "preferencias_incumplidas": 14,
+        "desajuste_semanal_h": 226.125,
+        "horas_nocturnas": 264.0,
+        "horas_fines_festivos": 138.0
+      }
+    },
+    {
+      "escenario": "05_0",
+      "semilla": 211,
+      "alternativas": 45,
+      "rangos": {
+        "desigualdad_noches_h": 307.92258064516125,
+        "desigualdad_fines_festivos_h": 158.85509668178562,
+        "preferencias_incumplidas": 17,
+        "desajuste_semanal_h": 204.0,
+        "horas_nocturnas": 368.0,
+        "horas_fines_festivos": 186.0
+      }
+    },
+    {
+      "escenario": "05_0",
+      "semilla": 212,
+      "alternativas": 34,
+      "rangos": {
+        "desigualdad_noches_h": 388.80645161290323,
+        "desigualdad_fines_festivos_h": 136.13272857483886,
+        "preferencias_incumplidas": 16,
+        "desajuste_semanal_h": 156.625,
+        "horas_nocturnas": 216.625,
+        "horas_fines_festivos": 156.0
+      }
+    },
+    {
+      "escenario": "05_0",
+      "semilla": 213,
+      "alternativas": 27,
+      "rangos": {
+        "desigualdad_noches_h": 351.52258064516127,
+        "desigualdad_fines_festivos_h": 170.72714251611362,
+        "preferencias_incumplidas": 10,
+        "desajuste_semanal_h": 164.75,
+        "horas_nocturnas": 385.0,
+        "horas_fines_festivos": 222.0
+      }
+    },
+    {
+      "escenario": "05_0",
+      "semilla": 214,
+      "alternativas": 35,
+      "rangos": {
+        "desigualdad_noches_h": 419.40645161290325,
+        "desigualdad_fines_festivos_h": 166.13034137025545,
+        "preferencias_incumplidas": 17,
+        "desajuste_semanal_h": 187.25,
+        "horas_nocturnas": 280.0,
+        "horas_fines_festivos": 162.0
+      }
+    },
+    {
+      "escenario": "05_0",
+      "semilla": 215,
+      "alternativas": 48,
+      "rangos": {
+        "desigualdad_noches_h": 504.7741935483871,
+        "desigualdad_fines_festivos_h": 171.1444258772977,
+        "preferencias_incumplidas": 19,
+        "desajuste_semanal_h": 177.0,
+        "horas_nocturnas": 472.0,
+        "horas_fines_festivos": 204.0
+      }
+    },
+    {
+      "escenario": "05_0",
+      "semilla": 216,
+      "alternativas": 18,
+      "rangos": {
+        "desigualdad_noches_h": 343.53548387096777,
+        "desigualdad_fines_festivos_h": 112.43256147051804,
+        "preferencias_incumplidas": 13,
+        "desajuste_semanal_h": 204.25,
+        "horas_nocturnas": 296.0,
+        "horas_fines_festivos": 178.0
+      }
+    },
+    {
+      "escenario": "05_0",
+      "semilla": 217,
+      "alternativas": 40,
+      "rangos": {
+        "desigualdad_noches_h": 509.7290322580645,
+        "desigualdad_fines_festivos_h": 159.13583194079735,
+        "preferencias_incumplidas": 12,
+        "desajuste_semanal_h": 105.25,
+        "horas_nocturnas": 424.0,
+        "horas_fines_festivos": 180.0
+      }
+    },
+    {
+      "escenario": "05_0",
+      "semilla": 218,
+      "alternativas": 44,
+      "rangos": {
+        "desigualdad_noches_h": 301.41935483870975,
+        "desigualdad_fines_festivos_h": 160.70470279302936,
+        "preferencias_incumplidas": 19,
+        "desajuste_semanal_h": 220.0,
+        "horas_nocturnas": 344.0,
+        "horas_fines_festivos": 220.0
+      }
+    },
+    {
+      "escenario": "05_0",
+      "semilla": 219,
+      "alternativas": 22,
+      "rangos": {
+        "desigualdad_noches_h": 429.83225806451605,
+        "desigualdad_fines_festivos_h": 122.37765576509909,
+        "preferencias_incumplidas": 7,
+        "desajuste_semanal_h": 145.75,
+        "horas_nocturnas": 200.0,
+        "horas_fines_festivos": 130.0
+      }
+    },
+    {
+      "escenario": "05_0",
+      "semilla": 220,
+      "alternativas": 49,
+      "rangos": {
+        "desigualdad_noches_h": 321.0322580645161,
+        "desigualdad_fines_festivos_h": 150.87801384578657,
+        "preferencias_incumplidas": 18,
+        "desajuste_semanal_h": 225.25,
+        "horas_nocturnas": 312.0,
+        "horas_fines_festivos": 158.0
+      }
+    },
+    {
+      "escenario": "05_1",
+      "semilla": 211,
+      "alternativas": 37,
+      "rangos": {
+        "desigualdad_noches_h": 361.62777242044365,
+        "desigualdad_fines_festivos_h": 121.6971848846056,
+        "preferencias_incumplidas": 23,
+        "desajuste_semanal_h": 182.75,
+        "horas_nocturnas": 305.875,
+        "horas_fines_festivos": 158.0
+      }
+    },
+    {
+      "escenario": "05_1",
+      "semilla": 212,
+      "alternativas": 38,
+      "rangos": {
+        "desigualdad_noches_h": 483.5641272902604,
+        "desigualdad_fines_festivos_h": 204.7283794065432,
+        "preferencias_incumplidas": 18,
+        "desajuste_semanal_h": 210.75,
+        "horas_nocturnas": 272.0,
+        "horas_fines_festivos": 196.0
+      }
+    },
+    {
+      "escenario": "05_1",
+      "semilla": 213,
+      "alternativas": 33,
+      "rangos": {
+        "desigualdad_noches_h": 340.304725168756,
+        "desigualdad_fines_festivos_h": 122.41846309916309,
+        "preferencias_incumplidas": 19,
+        "desajuste_semanal_h": 172.25,
+        "horas_nocturnas": 336.0,
+        "horas_fines_festivos": 148.0
+      }
+    },
+    {
+      "escenario": "05_1",
+      "semilla": 214,
+      "alternativas": 34,
+      "rangos": {
+        "desigualdad_noches_h": 311.7145612343298,
+        "desigualdad_fines_festivos_h": 133.35835658128332,
+        "preferencias_incumplidas": 15,
+        "desajuste_semanal_h": 135.125,
+        "horas_nocturnas": 192.0,
+        "horas_fines_festivos": 166.0
+      }
+    },
+    {
+      "escenario": "05_1",
+      "semilla": 215,
+      "alternativas": 24,
+      "rangos": {
+        "desigualdad_noches_h": 267.2594021215043,
+        "desigualdad_fines_festivos_h": 123.9868120720264,
+        "preferencias_incumplidas": 14,
+        "desajuste_semanal_h": 136.0,
+        "horas_nocturnas": 264.0,
+        "horas_fines_festivos": 166.0
+      }
+    },
+    {
+      "escenario": "05_1",
+      "semilla": 216,
+      "alternativas": 51,
+      "rangos": {
+        "desigualdad_noches_h": 329.18563162970105,
+        "desigualdad_fines_festivos_h": 190.77758052244482,
+        "preferencias_incumplidas": 14,
+        "desajuste_semanal_h": 266.5,
+        "horas_nocturnas": 224.0,
+        "horas_fines_festivos": 126.0
+      }
+    },
+    {
+      "escenario": "05_1",
+      "semilla": 217,
+      "alternativas": 16,
+      "rangos": {
+        "desigualdad_noches_h": 358.43394406943105,
+        "desigualdad_fines_festivos_h": 109.49023586101953,
+        "preferencias_incumplidas": 17,
+        "desajuste_semanal_h": 110.25,
+        "horas_nocturnas": 200.0,
+        "horas_fines_festivos": 180.0
+      }
+    },
+    {
+      "escenario": "05_1",
+      "semilla": 218,
+      "alternativas": 33,
+      "rangos": {
+        "desigualdad_noches_h": 356.95274831243967,
+        "desigualdad_fines_festivos_h": 126.8151153943698,
+        "preferencias_incumplidas": 17,
+        "desajuste_semanal_h": 131.75,
+        "horas_nocturnas": 408.0,
+        "horas_fines_festivos": 162.0
+      }
+    },
+    {
+      "escenario": "05_1",
+      "semilla": 219,
+      "alternativas": 37,
+      "rangos": {
+        "desigualdad_noches_h": 273.58919961427193,
+        "desigualdad_fines_festivos_h": 137.228506213543,
+        "preferencias_incumplidas": 17,
+        "desajuste_semanal_h": 204.75,
+        "horas_nocturnas": 384.0,
+        "horas_fines_festivos": 140.0
+      }
+    },
+    {
+      "escenario": "05_1",
+      "semilla": 220,
+      "alternativas": 47,
+      "rangos": {
+        "desigualdad_noches_h": 329.28833172613304,
+        "desigualdad_fines_festivos_h": 149.82297742835405,
+        "preferencias_incumplidas": 19,
+        "desajuste_semanal_h": 157.25,
+        "horas_nocturnas": 384.0,
+        "horas_fines_festivos": 200.0
+      }
+    },
+    {
+      "escenario": "05_2",
+      "semilla": 211,
+      "alternativas": 45,
+      "rangos": {
+        "desigualdad_noches_h": 269.76554536187564,
+        "desigualdad_fines_festivos_h": 98.34026258205691,
+        "preferencias_incumplidas": 11,
+        "desajuste_semanal_h": 135.0,
+        "horas_nocturnas": 232.0,
+        "horas_fines_festivos": 112.0
+      }
+    },
+    {
+      "escenario": "05_2",
+      "semilla": 212,
+      "alternativas": 34,
+      "rangos": {
+        "desigualdad_noches_h": 202.81345565749234,
+        "desigualdad_fines_festivos_h": 109.39168490153173,
+        "preferencias_incumplidas": 10,
+        "desajuste_semanal_h": 189.25,
+        "horas_nocturnas": 368.0,
+        "horas_fines_festivos": 104.0
+      }
+    },
+    {
+      "escenario": "05_2",
+      "semilla": 213,
+      "alternativas": 34,
+      "rangos": {
+        "desigualdad_noches_h": 284.901121304791,
+        "desigualdad_fines_festivos_h": 138.60722100656457,
+        "preferencias_incumplidas": 17,
+        "desajuste_semanal_h": 216.25,
+        "horas_nocturnas": 321.0,
+        "horas_fines_festivos": 94.0
+      }
+    },
+    {
+      "escenario": "05_2",
+      "semilla": 214,
+      "alternativas": 15,
+      "rangos": {
+        "desigualdad_noches_h": 93.94495412844037,
+        "desigualdad_fines_festivos_h": 128.42013129102844,
+        "preferencias_incumplidas": 9,
+        "desajuste_semanal_h": 114.125,
+        "horas_nocturnas": 192.0,
+        "horas_fines_festivos": 115.875
+      }
+    },
+    {
+      "escenario": "05_2",
+      "semilla": 215,
+      "alternativas": 27,
+      "rangos": {
+        "desigualdad_noches_h": 311.3557594291539,
+        "desigualdad_fines_festivos_h": 110.18380743982496,
+        "preferencias_incumplidas": 11,
+        "desajuste_semanal_h": 147.125,
+        "horas_nocturnas": 192.0,
+        "horas_fines_festivos": 74.0
+      }
+    },
+    {
+      "escenario": "05_2",
+      "semilla": 216,
+      "alternativas": 11,
+      "rangos": {
+        "desigualdad_noches_h": 239.55963302752298,
+        "desigualdad_fines_festivos_h": 98.46827133479212,
+        "preferencias_incumplidas": 13,
+        "desajuste_semanal_h": 115.25,
+        "horas_nocturnas": 160.0,
+        "horas_fines_festivos": 148.0
+      }
+    },
+    {
+      "escenario": "05_2",
+      "semilla": 217,
+      "alternativas": 17,
+      "rangos": {
+        "desigualdad_noches_h": 220.493374108053,
+        "desigualdad_fines_festivos_h": 85.22428884026255,
+        "preferencias_incumplidas": 13,
+        "desajuste_semanal_h": 124.0,
+        "horas_nocturnas": 240.0,
+        "horas_fines_festivos": 100.0
+      }
+    },
+    {
+      "escenario": "05_2",
+      "semilla": 218,
+      "alternativas": 13,
+      "rangos": {
+        "desigualdad_noches_h": 306.47910295616725,
+        "desigualdad_fines_festivos_h": 80.7757111597374,
+        "preferencias_incumplidas": 10,
+        "desajuste_semanal_h": 162.75,
+        "horas_nocturnas": 168.0,
+        "horas_fines_festivos": 124.0
+      }
+    },
+    {
+      "escenario": "05_2",
+      "semilla": 219,
+      "alternativas": 19,
+      "rangos": {
+        "desigualdad_noches_h": 153.16615698267077,
+        "desigualdad_fines_festivos_h": 66.53938730853395,
+        "preferencias_incumplidas": 11,
+        "desajuste_semanal_h": 126.75,
+        "horas_nocturnas": 184.0,
+        "horas_fines_festivos": 72.0
+      }
+    },
+    {
+      "escenario": "05_2",
+      "semilla": 220,
+      "alternativas": 19,
+      "rangos": {
+        "desigualdad_noches_h": 334.9398572884811,
+        "desigualdad_fines_festivos_h": 134.37199124726476,
+        "preferencias_incumplidas": 6,
+        "desajuste_semanal_h": 131.0,
+        "horas_nocturnas": 176.0,
+        "horas_fines_festivos": 138.0
+      }
+    },
+    {
+      "escenario": "11_0",
+      "semilla": 211,
+      "alternativas": 19,
+      "rangos": {
+        "desigualdad_noches_h": 397.52258064516127,
+        "desigualdad_fines_festivos_h": 145.6614943900692,
+        "preferencias_incumplidas": 18,
+        "desajuste_semanal_h": 157.25,
+        "horas_nocturnas": 336.0,
+        "horas_fines_festivos": 166.0
+      }
+    },
+    {
+      "escenario": "11_0",
+      "semilla": 212,
+      "alternativas": 42,
+      "rangos": {
+        "desigualdad_noches_h": 361.9096774193548,
+        "desigualdad_fines_festivos_h": 150.2048221532585,
+        "preferencias_incumplidas": 17,
+        "desajuste_semanal_h": 251.0,
+        "horas_nocturnas": 392.0,
+        "horas_fines_festivos": 156.0
+      }
+    },
+    {
+      "escenario": "11_0",
+      "semilla": 213,
+      "alternativas": 31,
+      "rangos": {
+        "desigualdad_noches_h": 290.9935483870968,
+        "desigualdad_fines_festivos_h": 168.97875387920743,
+        "preferencias_incumplidas": 12,
+        "desajuste_semanal_h": 161.75,
+        "horas_nocturnas": 352.0,
+        "horas_fines_festivos": 148.0
+      }
+    },
+    {
+      "escenario": "11_0",
+      "semilla": 214,
+      "alternativas": 26,
+      "rangos": {
+        "desigualdad_noches_h": 205.4193548387097,
+        "desigualdad_fines_festivos_h": 98.47409883026978,
+        "preferencias_incumplidas": 13,
+        "desajuste_semanal_h": 171.25,
+        "horas_nocturnas": 352.0,
+        "horas_fines_festivos": 214.0
+      }
+    },
+    {
+      "escenario": "11_0",
+      "semilla": 215,
+      "alternativas": 38,
+      "rangos": {
+        "desigualdad_noches_h": 270.86451612903227,
+        "desigualdad_fines_festivos_h": 120.73525901169728,
+        "preferencias_incumplidas": 14,
+        "desajuste_semanal_h": 174.75,
+        "horas_nocturnas": 344.0,
+        "horas_fines_festivos": 190.0
+      }
+    },
+    {
+      "escenario": "11_0",
+      "semilla": 216,
+      "alternativas": 41,
+      "rangos": {
+        "desigualdad_noches_h": 294.4,
+        "desigualdad_fines_festivos_h": 136.25877297684414,
+        "preferencias_incumplidas": 15,
+        "desajuste_semanal_h": 202.75,
+        "horas_nocturnas": 392.0,
+        "horas_fines_festivos": 186.0
+      }
+    },
+    {
+      "escenario": "11_0",
+      "semilla": 217,
+      "alternativas": 24,
+      "rangos": {
+        "desigualdad_noches_h": 253.00645161290322,
+        "desigualdad_fines_festivos_h": 139.24850799713533,
+        "preferencias_incumplidas": 16,
+        "desajuste_semanal_h": 167.25,
+        "horas_nocturnas": 256.0,
+        "horas_fines_festivos": 102.0
+      }
+    },
+    {
+      "escenario": "11_0",
+      "semilla": 218,
+      "alternativas": 54,
+      "rangos": {
+        "desigualdad_noches_h": 301.6258064516129,
+        "desigualdad_fines_festivos_h": 201.88875626641203,
+        "preferencias_incumplidas": 15,
+        "desajuste_semanal_h": 204.75,
+        "horas_nocturnas": 392.0,
+        "horas_fines_festivos": 168.0
+      }
+    },
+    {
+      "escenario": "11_0",
+      "semilla": 219,
+      "alternativas": 24,
+      "rangos": {
+        "desigualdad_noches_h": 276.4387096774193,
+        "desigualdad_fines_festivos_h": 87.55311530198139,
+        "preferencias_incumplidas": 11,
+        "desajuste_semanal_h": 151.25,
+        "horas_nocturnas": 280.0,
+        "horas_fines_festivos": 130.0
+      }
+    },
+    {
+      "escenario": "11_0",
+      "semilla": 220,
+      "alternativas": 28,
+      "rangos": {
+        "desigualdad_noches_h": 243.30322580645156,
+        "desigualdad_fines_festivos_h": 138.40343757460013,
+        "preferencias_incumplidas": 17,
+        "desajuste_semanal_h": 139.0,
+        "horas_nocturnas": 304.0,
+        "horas_fines_festivos": 114.0
+      }
+    },
+    {
+      "escenario": "11_1",
+      "semilla": 211,
+      "alternativas": 27,
+      "rangos": {
+        "desigualdad_noches_h": 164.33558341369343,
+        "desigualdad_fines_festivos_h": 169.3857468932285,
+        "preferencias_incumplidas": 12,
+        "desajuste_semanal_h": 224.75,
+        "horas_nocturnas": 248.0,
+        "horas_fines_festivos": 150.0
+      }
+    },
+    {
+      "escenario": "11_1",
+      "semilla": 212,
+      "alternativas": 34,
+      "rangos": {
+        "desigualdad_noches_h": 351.7994214079074,
+        "desigualdad_fines_festivos_h": 164.106517879787,
+        "preferencias_incumplidas": 11,
+        "desajuste_semanal_h": 292.75,
+        "horas_nocturnas": 344.0,
+        "horas_fines_festivos": 130.0
+      }
+    },
+    {
+      "escenario": "11_1",
+      "semilla": 213,
+      "alternativas": 41,
+      "rangos": {
+        "desigualdad_noches_h": 462.87367405978785,
+        "desigualdad_fines_festivos_h": 147.10930763378138,
+        "preferencias_incumplidas": 14,
+        "desajuste_semanal_h": 168.0,
+        "horas_nocturnas": 328.0,
+        "horas_fines_festivos": 164.0
+      }
+    },
+    {
+      "escenario": "11_1",
+      "semilla": 214,
+      "alternativas": 45,
+      "rangos": {
+        "desigualdad_noches_h": 320.7405978784957,
+        "desigualdad_fines_festivos_h": 121.36139994927717,
+        "preferencias_incumplidas": 22,
+        "desajuste_semanal_h": 216.0,
+        "horas_nocturnas": 328.0,
+        "horas_fines_festivos": 130.0
+      }
+    },
+    {
+      "escenario": "11_1",
+      "semilla": 215,
+      "alternativas": 22,
+      "rangos": {
+        "desigualdad_noches_h": 238.59594985535193,
+        "desigualdad_fines_festivos_h": 120.60360131879281,
+        "preferencias_incumplidas": 15,
+        "desajuste_semanal_h": 190.0,
+        "horas_nocturnas": 224.0,
+        "horas_fines_festivos": 76.0
+      }
+    },
+    {
+      "escenario": "11_1",
+      "semilla": 216,
+      "alternativas": 50,
+      "rangos": {
+        "desigualdad_noches_h": 304.16972034715525,
+        "desigualdad_fines_festivos_h": 180.45751965508498,
+        "preferencias_incumplidas": 16,
+        "desajuste_semanal_h": 184.0,
+        "horas_nocturnas": 296.0,
+        "horas_fines_festivos": 180.0
+      }
+    },
+    {
+      "escenario": "11_1",
+      "semilla": 217,
+      "alternativas": 11,
+      "rangos": {
+        "desigualdad_noches_h": 355.8881388621022,
+        "desigualdad_fines_festivos_h": 60.62186152675628,
+        "preferencias_incumplidas": 12,
+        "desajuste_semanal_h": 84.25,
+        "horas_nocturnas": 208.0,
+        "horas_fines_festivos": 64.0
+      }
+    },
+    {
+      "escenario": "11_1",
+      "semilla": 218,
+      "alternativas": 30,
+      "rangos": {
+        "desigualdad_noches_h": 339.78013500482166,
+        "desigualdad_fines_festivos_h": 98.55237129089522,
+        "preferencias_incumplidas": 14,
+        "desajuste_semanal_h": 184.0,
+        "horas_nocturnas": 312.0,
+        "horas_fines_festivos": 158.0
+      }
+    },
+    {
+      "escenario": "11_1",
+      "semilla": 219,
+      "alternativas": 33,
+      "rangos": {
+        "desigualdad_noches_h": 329.41176470588243,
+        "desigualdad_fines_festivos_h": 176.6107025107786,
+        "preferencias_incumplidas": 14,
+        "desajuste_semanal_h": 180.25,
+        "horas_nocturnas": 256.0,
+        "horas_fines_festivos": 114.0
+      }
+    },
+    {
+      "escenario": "11_1",
+      "semilla": 220,
+      "alternativas": 21,
+      "rangos": {
+        "desigualdad_noches_h": 213.07618129218906,
+        "desigualdad_fines_festivos_h": 122.96119705807763,
+        "preferencias_incumplidas": 14,
+        "desajuste_semanal_h": 134.25,
+        "horas_nocturnas": 232.0,
+        "horas_fines_festivos": 108.0
+      }
+    },
+    {
+      "escenario": "11_2",
+      "semilla": 211,
+      "alternativas": 27,
+      "rangos": {
+        "desigualdad_noches_h": 310.5891946992864,
+        "desigualdad_fines_festivos_h": 125.4792122538293,
+        "preferencias_incumplidas": 10,
+        "desajuste_semanal_h": 120.75,
+        "horas_nocturnas": 360.0,
+        "horas_fines_festivos": 140.0
+      }
+    },
+    {
+      "escenario": "11_2",
+      "semilla": 212,
+      "alternativas": 31,
+      "rangos": {
+        "desigualdad_noches_h": 246.37716615698275,
+        "desigualdad_fines_festivos_h": 140.6958424507659,
+        "preferencias_incumplidas": 16,
+        "desajuste_semanal_h": 156.0,
+        "horas_nocturnas": 256.0,
+        "horas_fines_festivos": 128.0
+      }
+    },
+    {
+      "escenario": "11_2",
+      "semilla": 213,
+      "alternativas": 21,
+      "rangos": {
+        "desigualdad_noches_h": 255.5759429153925,
+        "desigualdad_fines_festivos_h": 98.9363375273523,
+        "preferencias_incumplidas": 8,
+        "desajuste_semanal_h": 188.375,
+        "horas_nocturnas": 256.0,
+        "horas_fines_festivos": 104.0
+      }
+    },
+    {
+      "escenario": "11_2",
+      "semilla": 214,
+      "alternativas": 32,
+      "rangos": {
+        "desigualdad_noches_h": 279.79612640163106,
+        "desigualdad_fines_festivos_h": 117.36542669584247,
+        "preferencias_incumplidas": 17,
+        "desajuste_semanal_h": 176.75,
+        "horas_nocturnas": 280.0,
+        "horas_fines_festivos": 124.0
+      }
+    },
+    {
+      "escenario": "11_2",
+      "semilla": 215,
+      "alternativas": 18,
+      "rangos": {
+        "desigualdad_noches_h": 134.80122324159026,
+        "desigualdad_fines_festivos_h": 52.92341356673958,
+        "preferencias_incumplidas": 8,
+        "desajuste_semanal_h": 129.875,
+        "horas_nocturnas": 88.0,
+        "horas_fines_festivos": 104.0
+      }
+    },
+    {
+      "escenario": "11_2",
+      "semilla": 216,
+      "alternativas": 23,
+      "rangos": {
+        "desigualdad_noches_h": 267.5963302752293,
+        "desigualdad_fines_festivos_h": 80.07986870897153,
+        "preferencias_incumplidas": 15,
+        "desajuste_semanal_h": 168.0,
+        "horas_nocturnas": 328.0,
+        "horas_fines_festivos": 80.0
+      }
+    },
+    {
+      "escenario": "11_2",
+      "semilla": 217,
+      "alternativas": 37,
+      "rangos": {
+        "desigualdad_noches_h": 157.0479102956167,
+        "desigualdad_fines_festivos_h": 174.7242888402626,
+        "preferencias_incumplidas": 13,
+        "desajuste_semanal_h": 131.0,
+        "horas_nocturnas": 240.0,
+        "horas_fines_festivos": 124.0
+      }
+    },
+    {
+      "escenario": "11_2",
+      "semilla": 218,
+      "alternativas": 31,
+      "rangos": {
+        "desigualdad_noches_h": 249.03567787971463,
+        "desigualdad_fines_festivos_h": 122.75273522975934,
+        "preferencias_incumplidas": 10,
+        "desajuste_semanal_h": 178.375,
+        "horas_nocturnas": 256.0,
+        "horas_fines_festivos": 118.0
+      }
+    },
+    {
+      "escenario": "11_2",
+      "semilla": 219,
+      "alternativas": 34,
+      "rangos": {
+        "desigualdad_noches_h": 291.95922528032617,
+        "desigualdad_fines_festivos_h": 108.65645514223195,
+        "preferencias_incumplidas": 13,
+        "desajuste_semanal_h": 148.0,
+        "horas_nocturnas": 177.75,
+        "horas_fines_festivos": 114.0
+      }
+    },
+    {
+      "escenario": "11_2",
+      "semilla": 220,
+      "alternativas": 31,
+      "rangos": {
+        "desigualdad_noches_h": 183.74719673802247,
+        "desigualdad_fines_festivos_h": 115.09409190371989,
+        "preferencias_incumplidas": 13,
+        "desajuste_semanal_h": 179.375,
+        "horas_nocturnas": 192.0,
+        "horas_fines_festivos": 108.0
+      }
+    }
+  ],
+  "trios_comparables": [
+    [
+      "02_0",
+      211
+    ],
+    [
+      "02_0",
+      212
+    ],
+    [
+      "02_0",
+      213
+    ],
+    [
+      "02_0",
+      214
+    ],
+    [
+      "02_0",
+      215
+    ],
+    [
+      "02_0",
+      216
+    ],
+    [
+      "02_0",
+      217
+    ],
+    [
+      "02_0",
+      218
+    ],
+    [
+      "02_0",
+      219
+    ],
+    [
+      "02_0",
+      220
+    ],
+    [
+      "02_1",
+      211
+    ],
+    [
+      "02_1",
+      212
+    ],
+    [
+      "02_1",
+      213
+    ],
+    [
+      "02_1",
+      214
+    ],
+    [
+      "02_1",
+      215
+    ],
+    [
+      "02_1",
+      216
+    ],
+    [
+      "02_1",
+      217
+    ],
+    [
+      "02_1",
+      218
+    ],
+    [
+      "02_1",
+      219
+    ],
+    [
+      "02_1",
+      220
+    ],
+    [
+      "02_2",
+      211
+    ],
+    [
+      "02_2",
+      212
+    ],
+    [
+      "02_2",
+      213
+    ],
+    [
+      "02_2",
+      214
+    ],
+    [
+      "02_2",
+      215
+    ],
+    [
+      "02_2",
+      216
+    ],
+    [
+      "02_2",
+      217
+    ],
+    [
+      "02_2",
+      218
+    ],
+    [
+      "02_2",
+      220
+    ],
+    [
+      "05_0",
+      211
+    ],
+    [
+      "05_0",
+      212
+    ],
+    [
+      "05_0",
+      213
+    ],
+    [
+      "05_0",
+      214
+    ],
+    [
+      "05_0",
+      215
+    ],
+    [
+      "05_0",
+      217
+    ],
+    [
+      "05_0",
+      218
+    ],
+    [
+      "05_0",
+      220
+    ],
+    [
+      "05_1",
+      211
+    ],
+    [
+      "05_1",
+      212
+    ],
+    [
+      "05_1",
+      213
+    ],
+    [
+      "05_1",
+      214
+    ],
+    [
+      "05_1",
+      215
+    ],
+    [
+      "05_1",
+      216
+    ],
+    [
+      "05_1",
+      217
+    ],
+    [
+      "05_1",
+      218
+    ],
+    [
+      "05_1",
+      219
+    ],
+    [
+      "05_1",
+      220
+    ],
+    [
+      "05_2",
+      211
+    ],
+    [
+      "05_2",
+      217
+    ],
+    [
+      "11_0",
+      211
+    ],
+    [
+      "11_0",
+      212
+    ],
+    [
+      "11_0",
+      213
+    ],
+    [
+      "11_0",
+      214
+    ],
+    [
+      "11_0",
+      215
+    ],
+    [
+      "11_0",
+      217
+    ],
+    [
+      "11_0",
+      218
+    ],
+    [
+      "11_0",
+      220
+    ],
+    [
+      "11_1",
+      211
+    ],
+    [
+      "11_1",
+      212
+    ],
+    [
+      "11_1",
+      213
+    ],
+    [
+      "11_1",
+      214
+    ],
+    [
+      "11_1",
+      215
+    ],
+    [
+      "11_1",
+      216
+    ],
+    [
+      "11_1",
+      217
+    ],
+    [
+      "11_1",
+      218
+    ],
+    [
+      "11_1",
+      219
+    ],
+    [
+      "11_1",
+      220
+    ],
+    [
+      "11_2",
+      211
+    ],
+    [
+      "11_2",
+      217
+    ]
+  ],
+  "trios_por_escenario": {
+    "02_0": 10,
+    "02_1": 10,
+    "02_2": 9,
+    "05_0": 8,
+    "05_1": 10,
+    "05_2": 2,
+    "11_0": 8,
+    "11_1": 10,
+    "11_2": 2
+  },
+  "calidad_trios_por_solucion": {
+    "CP-SAT": {
+      "desigualdad_noches_h": {
+        "n": 69,
+        "mediana": 854.8129032258065,
+        "q1": 776.4705882352941,
+        "q3": 905.2903225806451,
+        "minimo": 524.1118611378978,
+        "maximo": 1003.2538226299694
+      },
+      "desigualdad_fines_festivos_h": {
+        "n": 69,
+        "mediana": 327.02411076629267,
+        "q1": 297.07137741704463,
+        "q3": 354.66801927466395,
+        "minimo": 231.62262236875475,
+        "maximo": 427.0738016738524
+      },
+      "preferencias_incumplidas": {
+        "n": 69,
+        "mediana": 51.0,
+        "q1": 48.0,
+        "q3": 54.0,
+        "minimo": 41.0,
+        "maximo": 59.0
+      },
+      "desajuste_semanal_h": {
+        "n": 69,
+        "mediana": 892.0,
+        "q1": 860.875,
+        "q3": 914.875,
+        "minimo": 756.125,
+        "maximo": 983.0
+      },
+      "horas_nocturnas": {
+        "n": 69,
+        "mediana": 2176.0,
+        "q1": 2080.0,
+        "q3": 2336.0,
+        "minimo": 1992.0,
+        "maximo": 2584.0
+      },
+      "horas_fines_festivos": {
+        "n": 69,
+        "mediana": 1290.0,
+        "q1": 1212.0,
+        "q3": 1372.0,
+        "minimo": 1104.0,
+        "maximo": 1462.0
+      }
+    },
+    "Tabu": {
+      "desigualdad_noches_h": {
+        "n": 69,
+        "mediana": 551.1516393442623,
+        "q1": 486.2967741935484,
+        "q3": 618.7733847637415,
+        "minimo": 348.1118611378978,
+        "maximo": 787.9225806451612
+      },
+      "desigualdad_fines_festivos_h": {
+        "n": 69,
+        "mediana": 306.36428741943183,
+        "q1": 288.37225042301185,
+        "q3": 331.1548387096774,
+        "minimo": 211.94077176189052,
+        "maximo": 389.82668894724276
+      },
+      "preferencias_incumplidas": {
+        "n": 69,
+        "mediana": 52.0,
+        "q1": 49.0,
+        "q3": 55.0,
+        "minimo": 39.0,
+        "maximo": 63.0
+      },
+      "desajuste_semanal_h": {
+        "n": 69,
+        "mediana": 927.0,
+        "q1": 898.125,
+        "q3": 970.5,
+        "minimo": 836.0,
+        "maximo": 1025.625
+      },
+      "horas_nocturnas": {
+        "n": 69,
+        "mediana": 2195.0,
+        "q1": 2094.25,
+        "q3": 2351.125,
+        "minimo": 1881.75,
+        "maximo": 2581.5
+      },
+      "horas_fines_festivos": {
+        "n": 69,
+        "mediana": 1287.5,
+        "q1": 1198.0,
+        "q3": 1370.0,
+        "minimo": 1108.25,
+        "maximo": 1515.375
+      }
+    },
+    "NSGA-II": {
+      "desigualdad_noches_h": {
+        "n": 69,
+        "mediana": 538.970106075217,
+        "q1": 512.2064516129033,
+        "q3": 577.4515800203874,
+        "minimo": 365.93548387096774,
+        "maximo": 761.3935483870968
+      },
+      "desigualdad_fines_festivos_h": {
+        "n": 69,
+        "mediana": 289.12807506974383,
+        "q1": 265.1544509256911,
+        "q3": 313.7560175054705,
+        "minimo": 193.73257553096022,
+        "maximo": 375.24118691351765
+      },
+      "preferencias_incumplidas": {
+        "n": 69,
+        "mediana": 50.0,
+        "q1": 47.0,
+        "q3": 54.0,
+        "minimo": 40.0,
+        "maximo": 61.0
+      },
+      "desajuste_semanal_h": {
+        "n": 69,
+        "mediana": 887.125,
+        "q1": 859.875,
+        "q3": 915.875,
+        "minimo": 776.875,
+        "maximo": 1015.875
+      },
+      "horas_nocturnas": {
+        "n": 69,
+        "mediana": 2062.5,
+        "q1": 1952.0,
+        "q3": 2184.0,
+        "minimo": 1728.0,
+        "maximo": 2440.0
+      },
+      "horas_fines_festivos": {
+        "n": 69,
+        "mediana": 1306.0,
+        "q1": 1212.0,
+        "q3": 1384.0,
+        "minimo": 1124.0,
+        "maximo": 1506.0
+      }
+    }
+  },
+  "cp_sat": {
+    "arranques_validos": 67,
+    "validos_desde_arranque_incompleto": 2,
+    "sin_dato_arranque": 0,
+    "estados_por_fase": {
+      "factibilidad": {
+        "CONSTRUCCION_VALIDADA": 67,
+        "UNKNOWN": 21,
+        "OPTIMAL": 2
+      },
+      "N": {
+        "FEASIBLE": 69
+      },
+      "W": {
+        "FEASIBLE": 69
+      },
+      "P": {
+        "FEASIBLE": 69
+      },
+      "H": {
+        "FEASIBLE": 69
+      }
+    },
+    "optimos_lexicograficos_declarados": []
+  },
+  "resumen_archivos_nsga": {
+    "total_alternativas": 2845,
+    "tamano_archivo": {
+      "n": 90,
+      "mediana": 31.0,
+      "q1": 24.0,
+      "q3": 38.0,
+      "minimo": 11.0,
+      "maximo": 62.0
+    },
+    "rangos": {
+      "desigualdad_noches_h": {
+        "n": 90,
+        "mediana": 307.84508237151033,
+        "q1": 258.49680771692044,
+        "q3": 358.3799421407907,
+        "minimo": 93.94495412844037,
+        "maximo": 597.3353423336548
+      },
+      "desigualdad_fines_festivos_h": {
+        "n": 90,
+        "mediana": 133.34863686078825,
+        "q1": 113.15228739880155,
+        "q3": 158.5825429720033,
+        "minimo": 52.92341356673958,
+        "maximo": 221.67741935483872
+      },
+      "preferencias_incumplidas": {
+        "n": 90,
+        "mediana": 14.0,
+        "q1": 12.0,
+        "q3": 17.0,
+        "minimo": 6.0,
+        "maximo": 23.0
+      },
+      "desajuste_semanal_h": {
+        "n": 90,
+        "mediana": 177.6875,
+        "q1": 148.8125,
+        "q3": 208.875,
+        "minimo": 84.25,
+        "maximo": 292.75
+      },
+      "horas_nocturnas": {
+        "n": 90,
+        "mediana": 308.9375,
+        "q1": 240.0,
+        "q3": 368.0,
+        "minimo": 88.0,
+        "maximo": 568.0
+      },
+      "horas_fines_festivos": {
+        "n": 90,
+        "mediana": 148.0,
+        "q1": 115.90625,
+        "q3": 168.0,
+        "minimo": 64.0,
+        "maximo": 228.0
+      }
+    }
+  },
+  "comprobacion_modelo_asignaciones_fijas": [
+    {
+      "escenario": "02_0",
+      "semilla": 211,
+      "solucion": "NSGA-II",
+      "estado": "OPTIMAL",
+      "valores_esperados": [
+        0,
+        359546880,
+        99237888,
+        53,
+        7774
+      ],
+      "valores_comprobados": [
+        0,
+        359546880,
+        99237888,
+        53,
+        7774
+      ],
+      "coinciden": true
+    },
+    {
+      "escenario": "02_1",
+      "semilla": 211,
+      "solucion": "NSGA-II",
+      "estado": "OPTIMAL",
+      "valores_esperados": [
+        0,
+        293847040,
+        108916736,
+        55,
+        7098
+      ],
+      "valores_comprobados": [
+        0,
+        293847040,
+        108916736,
+        55,
+        7098
+      ],
+      "coinciden": true
+    },
+    {
+      "escenario": "02_2",
+      "semilla": 211,
+      "solucion": "NSGA-II",
+      "estado": "OPTIMAL",
+      "valores_esperados": [
+        0,
+        263581184,
+        120116736,
+        57,
+        6809
+      ],
+      "valores_comprobados": [
+        0,
+        263581184,
+        120116736,
+        57,
+        6809
+      ],
+      "coinciden": true
+    },
+    {
+      "escenario": "05_0",
+      "semilla": 211,
+      "solucion": "NSGA-II",
+      "estado": "OPTIMAL",
+      "valores_esperados": [
+        0,
+        307937280,
+        193190912,
+        47,
+        6569
+      ],
+      "valores_comprobados": [
+        0,
+        307937280,
+        193190912,
+        47,
+        6569
+      ],
+      "coinciden": true
+    },
+    {
+      "escenario": "05_1",
+      "semilla": 211,
+      "solucion": "NSGA-II",
+      "estado": "OPTIMAL",
+      "valores_esperados": [
+        0,
+        268476416,
+        168428032,
+        46,
+        6681
+      ],
+      "valores_comprobados": [
+        0,
+        268476416,
+        168428032,
+        46,
+        6681
+      ],
+      "coinciden": true
+    },
+    {
+      "escenario": "05_2",
+      "semilla": 211,
+      "solucion": "NSGA-II",
+      "estado": "OPTIMAL",
+      "valores_esperados": [
+        0,
+        314466304,
+        121763328,
+        46,
+        7081
+      ],
+      "valores_comprobados": [
+        0,
+        314466304,
+        121763328,
+        46,
+        7081
+      ],
+      "coinciden": true
+    },
+    {
+      "escenario": "11_0",
+      "semilla": 211,
+      "solucion": "NSGA-II",
+      "estado": "OPTIMAL",
+      "valores_esperados": [
+        0,
+        361209856,
+        186871808,
+        44,
+        7137
+      ],
+      "valores_comprobados": [
+        0,
+        361209856,
+        186871808,
+        44,
+        7137
+      ],
+      "coinciden": true
+    },
+    {
+      "escenario": "11_1",
+      "semilla": 211,
+      "solucion": "NSGA-II",
+      "estado": "OPTIMAL",
+      "valores_esperados": [
+        0,
+        248725504,
+        188406272,
+        45,
+        7153
+      ],
+      "valores_comprobados": [
+        0,
+        248725504,
+        188406272,
+        45,
+        7153
+      ],
+      "coinciden": true
+    },
+    {
+      "escenario": "11_2",
+      "semilla": 211,
+      "solucion": "NSGA-II",
+      "estado": "OPTIMAL",
+      "valores_esperados": [
+        0,
+        279216128,
+        146827776,
+        50,
+        6647
+      ],
+      "valores_comprobados": [
+        0,
+        279216128,
+        146827776,
+        50,
+        6647
+      ],
+      "coinciden": true
+    }
+  ]
+}

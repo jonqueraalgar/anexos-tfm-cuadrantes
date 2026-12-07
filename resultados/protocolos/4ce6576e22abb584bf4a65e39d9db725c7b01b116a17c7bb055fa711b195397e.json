@@ -1,0 +1,493 @@
+{
+  "jornada_cuatro_semanas": {
+    "jornada_completa_h": [
+      140,
+      160
+    ],
+    "referencia_h": 150,
+    "descuento_dia_completo_h": 7.5,
+    "proporcional_al_contrato": true,
+    "limites_incluidos": true
+  },
+  "personas_por_turno_completo": {
+    "servicios": 4,
+    "administracion": 1
+  },
+  "plantilla": {
+    "servicios": 24,
+    "administracion": 7,
+    "mixto": 9
+  },
+  "casos_sha256": {
+    "02_2": "8b675b7315128990acdb6df04c3fbf63c3ba0587be72343b0a80727ffe443ad2",
+    "05_0": "75f08c424b3d073b8c4d98ef39d64b3fe488231cb51b9aac5427d5524578a140",
+    "05_1": "1e5cec1ee0d2a18a6a012fca318ab396726ed0470ae519f5d0ef543f71415b7b",
+    "05_2": "20e1f7587ff0e6f9c7e2565eb0982bb281206ddecdf3b146ee0bbe890d75204a",
+    "11_0": "dfdf2458cb32060c50cc9f1c5e2ac86c50fa3ef36a5c8849d634fe1513e6ce32",
+    "11_1": "bae5eb183b00407e2374d035b3a52747547d172bbec8144988bb7c6aa3f0c1d1",
+    "11_2": "ae6b51430a39d390973494fd88b718340f0b73ccf1249706b41f0c0f0286ccd4"
+  },
+  "escenarios": [
+    [
+      2,
+      2
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      11,
+      0
+    ],
+    [
+      11,
+      1
+    ],
+    [
+      11,
+      2
+    ]
+  ],
+  "semillas": [
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220
+  ],
+  "metodos": [
+    "CP-SAT",
+    "Tabu",
+    "NSGA-II"
+  ],
+  "parametros": {
+    "CP-SAT": {
+      "feasibility_limit": 180,
+      "phase_limit": 45
+    },
+    "Tabu": {
+      "iterations": 150,
+      "neighbors": 12,
+      "tenure": 12,
+      "stagnation": 40,
+      "repair_probability": 0.15
+    },
+    "NSGA-II": {
+      "population_size": 16,
+      "generations": 30,
+      "stagnation": 10,
+      "repair_probability": 0.5,
+      "crossover_probability": 0.9
+    }
+  },
+  "limite_s": 1800,
+  "orden": [
+    [
+      2,
+      2,
+      219,
+      "CP-SAT"
+    ],
+    [
+      2,
+      2,
+      220,
+      "CP-SAT"
+    ],
+    [
+      5,
+      0,
+      211,
+      "CP-SAT"
+    ],
+    [
+      5,
+      0,
+      212,
+      "CP-SAT"
+    ],
+    [
+      5,
+      0,
+      213,
+      "CP-SAT"
+    ],
+    [
+      5,
+      0,
+      214,
+      "CP-SAT"
+    ],
+    [
+      5,
+      0,
+      215,
+      "CP-SAT"
+    ],
+    [
+      5,
+      0,
+      216,
+      "CP-SAT"
+    ],
+    [
+      5,
+      0,
+      217,
+      "CP-SAT"
+    ],
+    [
+      5,
+      0,
+      218,
+      "CP-SAT"
+    ],
+    [
+      5,
+      0,
+      219,
+      "CP-SAT"
+    ],
+    [
+      5,
+      0,
+      220,
+      "CP-SAT"
+    ],
+    [
+      5,
+      1,
+      211,
+      "CP-SAT"
+    ],
+    [
+      5,
+      1,
+      212,
+      "CP-SAT"
+    ],
+    [
+      5,
+      1,
+      213,
+      "CP-SAT"
+    ],
+    [
+      5,
+      1,
+      214,
+      "CP-SAT"
+    ],
+    [
+      5,
+      1,
+      215,
+      "CP-SAT"
+    ],
+    [
+      5,
+      1,
+      216,
+      "CP-SAT"
+    ],
+    [
+      5,
+      1,
+      217,
+      "CP-SAT"
+    ],
+    [
+      5,
+      1,
+      218,
+      "CP-SAT"
+    ],
+    [
+      5,
+      1,
+      219,
+      "CP-SAT"
+    ],
+    [
+      5,
+      1,
+      220,
+      "CP-SAT"
+    ],
+    [
+      5,
+      2,
+      211,
+      "CP-SAT"
+    ],
+    [
+      5,
+      2,
+      212,
+      "CP-SAT"
+    ],
+    [
+      5,
+      2,
+      213,
+      "CP-SAT"
+    ],
+    [
+      5,
+      2,
+      214,
+      "CP-SAT"
+    ],
+    [
+      5,
+      2,
+      215,
+      "CP-SAT"
+    ],
+    [
+      5,
+      2,
+      216,
+      "CP-SAT"
+    ],
+    [
+      5,
+      2,
+      217,
+      "CP-SAT"
+    ],
+    [
+      5,
+      2,
+      218,
+      "CP-SAT"
+    ],
+    [
+      5,
+      2,
+      219,
+      "CP-SAT"
+    ],
+    [
+      5,
+      2,
+      220,
+      "CP-SAT"
+    ],
+    [
+      11,
+      0,
+      211,
+      "CP-SAT"
+    ],
+    [
+      11,
+      0,
+      212,
+      "CP-SAT"
+    ],
+    [
+      11,
+      0,
+      213,
+      "CP-SAT"
+    ],
+    [
+      11,
+      0,
+      214,
+      "CP-SAT"
+    ],
+    [
+      11,
+      0,
+      215,
+      "CP-SAT"
+    ],
+    [
+      11,
+      0,
+      216,
+      "CP-SAT"
+    ],
+    [
+      11,
+      0,
+      217,
+      "CP-SAT"
+    ],
+    [
+      11,
+      0,
+      218,
+      "CP-SAT"
+    ],
+    [
+      11,
+      0,
+      219,
+      "CP-SAT"
+    ],
+    [
+      11,
+      0,
+      220,
+      "CP-SAT"
+    ],
+    [
+      11,
+      1,
+      211,
+      "CP-SAT"
+    ],
+    [
+      11,
+      1,
+      212,
+      "CP-SAT"
+    ],
+    [
+      11,
+      1,
+      213,
+      "CP-SAT"
+    ],
+    [
+      11,
+      1,
+      214,
+      "CP-SAT"
+    ],
+    [
+      11,
+      1,
+      215,
+      "CP-SAT"
+    ],
+    [
+      11,
+      1,
+      216,
+      "CP-SAT"
+    ],
+    [
+      11,
+      1,
+      217,
+      "CP-SAT"
+    ],
+    [
+      11,
+      1,
+      218,
+      "CP-SAT"
+    ],
+    [
+      11,
+      1,
+      219,
+      "CP-SAT"
+    ],
+    [
+      11,
+      1,
+      220,
+      "CP-SAT"
+    ],
+    [
+      11,
+      2,
+      211,
+      "CP-SAT"
+    ],
+    [
+      11,
+      2,
+      212,
+      "CP-SAT"
+    ],
+    [
+      11,
+      2,
+      213,
+      "CP-SAT"
+    ],
+    [
+      11,
+      2,
+      214,
+      "CP-SAT"
+    ],
+    [
+      11,
+      2,
+      215,
+      "CP-SAT"
+    ],
+    [
+      11,
+      2,
+      216,
+      "CP-SAT"
+    ],
+    [
+      11,
+      2,
+      217,
+      "CP-SAT"
+    ],
+    [
+      11,
+      2,
+      218,
+      "CP-SAT"
+    ],
+    [
+      11,
+      2,
+      219,
+      "CP-SAT"
+    ],
+    [
+      11,
+      2,
+      220,
+      "CP-SAT"
+    ]
+  ],
+  "codigo_sha256": {
+    "modelo.py": "4b36a4207da0b5c65e49592fcb0b3b024410cf9d6128d94a7cccfde71d542973",
+    "heuristicas.py": "8c750a52eb5901cc68599ff6e440cf239b27f9ecdd198ae1bf91f5e3f17c6e8e",
+    "cp_directo.py": "3a3b9fd9479b9ac97797b2efce2b0c42b436f7981866b928ecb89747109598f2",
+    "experimento.py": "bf3a7f9a4ad1b927ebdcb103bd6cea97c12ea0cc915e8be17c71dcfe68060da3",
+    "test_reglas.py": "c8d5866e287c2a876b3368846532d6407261395f760394c46160501fb5ff8cda",
+    "test_modelo.py": "21ed631d3a1f8c6467a5ef2a015a3d172e54cde35953843f7040d3213dd221b3",
+    "test_registro.py": "74cd0dbfe17113220d90d9a2fd4b57f8957c08215793e1af0284c73fc66f37c4"
+  },
+  "python": "3.13.18",
+  "plataforma": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "paquetes": {
+    "ortools": "9.15.6755",
+    "numpy": "2.1.3"
+  },
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "memoria_gib": 12.7,
+  "afinidad_disponible": [
+    0,
+    1
+  ]
+}

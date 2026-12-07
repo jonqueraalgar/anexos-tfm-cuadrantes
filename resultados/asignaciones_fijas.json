@@ -1,0 +1,191 @@
+[
+  {
+    "escenario": "02_0",
+    "semilla": 211,
+    "solucion": "NSGA-II",
+    "estado": "OPTIMAL",
+    "valores_esperados": [
+      0,
+      359546880,
+      99237888,
+      53,
+      7774
+    ],
+    "valores_comprobados": [
+      0,
+      359546880,
+      99237888,
+      53,
+      7774
+    ],
+    "coinciden": true
+  },
+  {
+    "escenario": "02_1",
+    "semilla": 211,
+    "solucion": "NSGA-II",
+    "estado": "OPTIMAL",
+    "valores_esperados": [
+      0,
+      293847040,
+      108916736,
+      55,
+      7098
+    ],
+    "valores_comprobados": [
+      0,
+      293847040,
+      108916736,
+      55,
+      7098
+    ],
+    "coinciden": true
+  },
+  {
+    "escenario": "02_2",
+    "semilla": 211,
+    "solucion": "NSGA-II",
+    "estado": "OPTIMAL",
+    "valores_esperados": [
+      0,
+      263581184,
+      120116736,
+      57,
+      6809
+    ],
+    "valores_comprobados": [
+      0,
+      263581184,
+      120116736,
+      57,
+      6809
+    ],
+    "coinciden": true
+  },
+  {
+    "escenario": "05_0",
+    "semilla": 211,
+    "solucion": "NSGA-II",
+    "estado": "OPTIMAL",
+    "valores_esperados": [
+      0,
+      307937280,
+      193190912,
+      47,
+      6569
+    ],
+    "valores_comprobados": [
+      0,
+      307937280,
+      193190912,
+      47,
+      6569
+    ],
+    "coinciden": true
+  },
+  {
+    "escenario": "05_1",
+    "semilla": 211,
+    "solucion": "NSGA-II",
+    "estado": "OPTIMAL",
+    "valores_esperados": [
+      0,
+      268476416,
+      168428032,
+      46,
+      6681
+    ],
+    "valores_comprobados": [
+      0,
+      268476416,
+      168428032,
+      46,
+      6681
+    ],
+    "coinciden": true
+  },
+  {
+    "escenario": "05_2",
+    "semilla": 211,
+    "solucion": "NSGA-II",
+    "estado": "OPTIMAL",
+    "valores_esperados": [
+      0,
+      314466304,
+      121763328,
+      46,
+      7081
+    ],
+    "valores_comprobados": [
+      0,
+      314466304,
+      121763328,
+      46,
+      7081
+    ],
+    "coinciden": true
+  },
+  {
+    "escenario": "11_0",
+    "semilla": 211,
+    "solucion": "NSGA-II",
+    "estado": "OPTIMAL",
+    "valores_esperados": [
+      0,
+      361209856,
+      186871808,
+      44,
+      7137
+    ],
+    "valores_comprobados": [
+      0,
+      361209856,
+      186871808,
+      44,
+      7137
+    ],
+    "coinciden": true
+  },
+  {
+    "escenario": "11_1",
+    "semilla": 211,
+    "solucion": "NSGA-II",
+    "estado": "OPTIMAL",
+    "valores_esperados": [
+      0,
+      248725504,
+      188406272,
+      45,
+      7153
+    ],
+    "valores_comprobados": [
+      0,
+      248725504,
+      188406272,
+      45,
+      7153
+    ],
+    "coinciden": true
+  },
+  {
+    "escenario": "11_2",
+    "semilla": 211,
+    "solucion": "NSGA-II",
+    "estado": "OPTIMAL",
+    "valores_esperados": [
+      0,
+      279216128,
+      146827776,
+      50,
+      6647
+    ],
+    "valores_comprobados": [
+      0,
+      279216128,
+      146827776,
+      50,
+      6647
+    ],
+    "coinciden": true
+  }
+]

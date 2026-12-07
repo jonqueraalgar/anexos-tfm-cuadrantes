@@ -1,0 +1,16 @@
+{
+  "registros": 270,
+  "conteos": {
+    "CP-SAT_intentos": 90,
+    "CP-SAT_validos": 69,
+    "NSGA-II_intentos": 90,
+    "NSGA-II_validos": 90,
+    "Tabu_intentos": 90,
+    "Tabu_validos": 85
+  },
+  "errores": [],
+  "protocolos_de_origen": [
+    "4ce6576e22abb584bf4a65e39d9db725c7b01b116a17c7bb055fa711b195397e",
+    "fa3719ec9ad0ef57f12321d4b20fe568cea321d840c18a852c4ef279529d9d7f"
+  ]
+}
